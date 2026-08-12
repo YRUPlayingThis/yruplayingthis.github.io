@@ -1,50 +1,37 @@
-<!DOCTYPE html>
-<html>
-<head>
-  <title>Home</title>
-  <link rel="stylesheet" href="/style.css">
-  <link href="https://fonts.googleapis.com/css2?family=Spectral:wght@400;600&display=swap" rel="stylesheet">
-</head>
-
-  
-<body>
-  <header>
-
-    <!--Navigator to travel across page-->
-    <nav id="top">
-      <a href="/index.html">Home Page</a>
-      <a href="/progress/index.html">Progress</a>
-      <a href="/notes/index.html">Notes</a> 
-      <a href="/personal_project/index.html">Personal Projects</a>
-    </nav>
-
-    <h1>Home Page</h1>
-    <h4>Last Updated: <time datetime="2025-6-10">6-10-2025</time></h4>
-  
-  </header>
-  <main> <!--Basic Intro about page contents-->
-    <p>Welcome to my home page, the start of my website!
-      On this site you will find all my current and past projects, notes, guides, goals, and accomplishments!
-      I try to keep it as up to date as possible so that you can see everything I have and am curently working on at the moment.
-      Feel free to explore around through the pages listed at the above <b>Header Navigation Bar</b> to learn more about my work!
-      <br>My pages contain the following:
-    </p>
-
-    <ul><!--List out the functions of my web pages-->
-      <li><b>Home:</b> As you are reading, this page is a basic introduction to my website, containing basic information for my visitors!</li>
-      
-      <li><b>Progress:</b> A page devoted to my past and present goals, lists, and charts of what I've aimed 
-        to accomplish and what I've actually managed to complete or take care of.</li>
-
-      <li><b>Notes:</b> A page dedicated to listing the different subjects I've taken notes on, including the actual notes 
-        I've written to track important details I wanted to remember and study. This section is mostly for my own future reference.</li>
-        
-      <li><b>Personal Projects:</b> A page that holds all my self-created projects, which may include web pages, scripts, style sheet themes and formats, 
-        and anything else I decide to build and share. I do also include any failed projects, mainly so that I may revisit 
-        them after learning from any mistakes or gaining new knowledge.</li>
-    </ul>
-
-  </main>
-  
-</body>  
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#ff76ad" />
+    <title>Lil's 21st Secret Vault</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=DM+Sans:wght@400;500;700;800&family=Pacifico&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main class="vault">
+      <div class="sparkles" aria-hidden="true"></div>
+      <header class="topbar"><span>lilOS 21.0</span><span id="progress">secret 1 / 21</span></header>
+      <section class="hero">
+        <p class="kicker">&star; private birthday transmission &star;</p>
+        <h1>Lil's <span>21st</span><br />Secret Vault</h1>
+        <p class="subtitle">A tiny handmade internet present for the cutest girly, from James.</p>
+         <div class="mascot" aria-hidden="true"><div class="ear left"></div><div class="ear right"></div><div class="face"><i></i><i></i><b>3</b></div><span>the vault gremlin</span></div>
+      </section>
+      <section class="challenge-window" aria-live="polite">
+        <div class="window-bar"><span class="dot pink"></span><span class="dot yellow"></span><span class="dot mint"></span><strong id="challenge-label">secret_01.exe</strong></div>
+        <div id="challenge" class="challenge"></div>
+      </section>
+      <section class="sticker-case" aria-labelledby="stickers-title">
+        <h2 id="stickers-title">Lil's collected stickers <span id="sticker-count">0 / 21</span></h2>
+        <div id="stickers" class="stickers"></div>
+      </section>
+      <section id="letter" class="letter hidden" aria-live="polite"></section>
+      <footer>made by Jam Jam with a wildly reasonable amount of affection &hearts;</footer>
+    </main>
+    <div id="toast" class="toast" role="status"></div>
+    <script src="script.js"></script>
+  </body>
 </html>
